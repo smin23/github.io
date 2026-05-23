@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CL Carpentry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <div class="nav-left">
+      <span>License #123456</span>
+    </div>
+
+    <div class="nav-center">
+
+      <ul>
+
+        <li><a href="#hero">HOME</a></li>
+
+        <!-- SERVICES -->
+        <li class="dropdown">
+          <a href="#services-grid">SERVICES</a>
+          <ul class="dropdown-content">
+            <li><a href="#services-grid">Bathroom Remodeling</a></li>
+            <li><a href="#services-grid">Kitchen Remodeling</a></li>
+            <li><a href="#services-grid">Home Remodeling</a></li>
+            <li><a href="#services-grid">Roofing</a></li>
+            <li><a href="#services-grid">Back Yard Remodel</a></li>
+            <li><a href="#services-grid">Home Restoration</a></li>
+            <li><a href="#services-grid">Construction Company</a></li>
+            <li><a href="#services-grid">Home Addition</a></li>
+          </ul>
+        </li>
+
+        <!-- ABOUT -->
+        <li class="dropdown">
+          <a href="#about">ABOUT US</a>
+          <ul class="dropdown-content">
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </li>
+
+        <!-- LOGO -->
+        <li class="logo">
+          <img src="clcarpente.jpg" alt="CL Carpentry Logo">
+        </li>
+
+        <!-- LOCATIONS -->
+        <li class="dropdown">
+          <a href="#locations">LOCATIONS</a>
+          <ul class="dropdown-content">
+            <li><a href="#locations">Salt Lake City, Utah</a></li>
+          </ul>
+        </li>
+
+        <!-- CONTACT -->
+        <li><a href="#appointment">CONTACT US</a></li>
+
+      </ul>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+
+    <div class="overlay">
+
+      <!-- LOGO EN VEZ DE TEXTO -->
+      <img src="clcarpente.jpg" alt="CL Carpentry Logo" class="hero-logo">
+
+      <p>
+        Custom Carpentry Services in Utah – Quality Woodwork for Homes & Businesses
+      </p>
+
+      <a href="#appointment" class="cta">
+        Book an Appointment
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+      We specialize in custom carpentry, remodeling,
+      and furniture design.
+    </p>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services-grid">
+
+    <div class="service">
+      <img src="bathroom.jpg" alt="">
+      <p>Bathroom Remodeling</p>
+    </div>
+
+    <div class="service">
+      <img src="kitchen.jpg" alt="">
+      <p>Kitchen Remodeling</p>
+    </div>
+
+    <div class="service">
+      <img src="home.jpg" alt="">
+      <p>Home Remodeling</p>
+    </div>
+
+    <div class="service">
+      <img src="roofing.jpg" alt="">
+      <p>Roofing</p>
+    </div>
+
+    <div class="service">
+      <img src="backyard.jpg" alt="">
+      <p>Back Yard Remodel</p>
+    </div>
+
+    <div class="service">
+      <img src="restoration.jpg" alt="">
+      <p>Home Restoration</p>
+    </div>
+
+    <div class="service">
+      <img src="construction.jpg" alt="">
+      <p>Construction Company</p>
+    </div>
+
+    <div class="service">
+      <img src="addition.jpg" alt="">
+      <p>Home Addition</p>
+    </div>
+
+  </section>
+
+  <!-- APPOINTMENT -->
+  <section id="appointment">
+
+    <h2>Book an Appointment</h2>
+
+    <form id="formCita">
+
+      <input type="text" id="nombre" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="date" id="fecha" required>
+      <input type="time" id="hora" required>
+
+      <button type="submit">
+        Send to CL Carpentry
+      </button>
+
+    </form>
+
+    <div id="confirmacion"></div>
+
+  </section>
+
+  <!-- LOCATIONS -->
+  <section id="locations">
+
+    <h2>Our Locations</h2>
+
+    <p>Salt Lake City, Utah</p>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📍 Serving Salt Lake City and surrounding areas</p>
+    <p>📞 +1 (801) 555-1234</p>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <img src="clcarpente.jpg" alt="CL Carpentry Logo" class="footer-logo">
+
+    <p>© 2026</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
